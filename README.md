@@ -50,6 +50,10 @@ python3 -m http.server 8000
 | `.nojekyll` | 让 GitHub Pages 直接发布静态文件 |
 | `LICENSE` | MIT 许可证 |
 
+## 开发与测试
+
+没有构建步骤，也还没有自动测试。改动后用浏览器打开 `index.html`，抽一次转盘、记一笔存入和一笔消费，再导出备份并导入，确认余额和流水一致。共享版改动后在 claude.ai 预览里做同样的检查。
+
 ## 发布
 
 - **单机版**：仓库 Settings → Pages，Source 选 *Deploy from a branch*，分支 `main`，目录 `/ (root)`；推送后自动更新。
