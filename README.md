@@ -1,5 +1,7 @@
 # 午饭小助手：抽饭店与饭钱记账
 
+**简体中文** | [English](README.en.md)
+
 同事们一起吃午饭用的小工具：转盘抽今天吃哪家，饭钱统一存在一位同事那里、每天按实际花费扣减。金额单位为加元（CAD）。纯 HTML / CSS / JavaScript，无依赖、无构建。
 
 **[▶ 多人共享版（推荐）](https://claude.ai/artifact/6weheAjdWcavcL1BmKXZ1e)** · [单机版](https://lv5accelerator-xy.github.io/lunch-money/)
